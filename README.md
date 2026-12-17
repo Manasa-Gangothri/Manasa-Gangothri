@@ -1,7 +1,6 @@
  <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8B6914,100:F5D77A&height=220&section=header&text=MANASA%20GANGOTHRI&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Aspiring%20Software%20Engineer&descSize=18&descAlignY=58&descColor=FFF0C2" width="100%"/>
-
+  
+ <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09001F,40:6A00F4,100:00D4FF&height=220&section=header&text=MANASA%20GANGOTHRI&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Aspiring%20Software%20Engineer&descSize=18&descAlignY=58&descColor=E0D7FF" width="100%"/> 
 
 <br/>
 
