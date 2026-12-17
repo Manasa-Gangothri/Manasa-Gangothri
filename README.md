@@ -24,7 +24,7 @@
 
 ---
 
-## 💫 About Me
+##  About Me
 
 ```yaml
 Name: Manasa Gangothri
@@ -51,7 +51,7 @@ Currently_Learning: Advanced AI/ML and Software Engineering
 
 ---
 
-## ⚡ Tech Arsenal
+##  Tech Arsenal
 
 <div align="center">
 
