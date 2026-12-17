@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Manasa-Gangothri/Manasa-Gangothri/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+</p>
 &#x20;\<div align="center">
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:12002F,40:5B21B6,100:00C2FF&height=220&section=header&text=MANASA%20GANGOTHRI&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Aspiring%20Software%20Engineer&descSize=18&descAlignY=58&descColor=E0D7FF](https://capsule-render.vercel.app/api?type=waving\&color=0:12002F,40:5B21B6,100:00C2FF\&height=220\&section=header\&text=MANASA%20GANGOTHRI\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=38\&animation=fadeIn\&desc=Aspiring%20Software%20Engineer\&descSize=18\&descAlignY=58\&descColor=E0D7FF)" width="100%"/>
