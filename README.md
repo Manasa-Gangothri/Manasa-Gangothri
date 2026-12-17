@@ -14,11 +14,11 @@
 <a href="mailto:ananthulamanasagangothri@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
-<img src="https://komarev.com/ghpvc/?username=Manasa-Gangothri&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile views"/>
 <a href="(https://amg-portfolio-khaki.vercel.app/)">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-FFB000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
+<img src="https://komarev.com/ghpvc/?username=Manasa-Gangothri&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile views"/>
+
 </div>
 
 ---
