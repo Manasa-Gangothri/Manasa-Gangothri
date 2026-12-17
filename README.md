@@ -31,7 +31,7 @@
 ```yaml
 Name: Manasa Gangothri
 Education: B.Tech - Computer Science & Engineering
-College: KPR Institute of Technology, Hyderabad
+College: Kommuri Pratap Reddy Institute of Technology, Hyderabad
 Graduation: 2027
 CGPA: 8.82/10
 Role: Aspiring Software Engineer
@@ -92,7 +92,6 @@ Currently_Learning: Advanced AI/ML and Software Engineering
 
 | Organization | Experience |
 |:---|:---|
-| Salesforce | Futureforce Software Engineering Intern |
 | Viswam.ai | Summer of AI Intern – Telugu LLM |
 | Infosys Springboard | Pragati Path to Future – Cohort 5 |
 | Infosys Springboard | Virtual Internship 6.0 – Spring Boot |
