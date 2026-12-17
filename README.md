@@ -97,55 +97,5 @@ Currently_Learning: Advanced AI/ML and Software Engineering
 | Infosys Springboard | Pragati Path to Future – Cohort 5 |
 | Infosys Springboard | Virtual Internship 6.0 – Spring Boot |
 
----
 
-## 🚀 Featured Projects
 
-### 🛡️ Network Intrusion Detection System Using Machine Learning
-
-- Identifying malicious network traffic using machine learning.
-- Working with CICIDS2017 and UNSW-NB15 datasets.
-- Decision Tree, Random Forest, SVM and XGBoost.
-- Binary and multiclass intrusion classification.
-- Streamlit dashboard and security alerts.
-
-**Tech:** Python | Machine Learning | Streamlit
-
-### ☕ Grid & Grind Express
-
-- Coffee ordering and management application.
-- Backend API development.
-- MongoDB database integration.
-
-**Tech:** Node.js | Express.js | MongoDB | HTML | CSS
-
-### 🌱 Agricultural Crops Recognition
-
-- Image classification for agricultural crop recognition.
-- HOG feature extraction.
-- Machine learning classification experiments.
-
-**Tech:** Python | OpenCV | Machine Learning | Tkinter
-
----
-
-## 🏆 Achievements & Certifications
-
-- 🥇 Top 10 Team – SAP Code Unnati Innovation Marathon.
-- 🌟 GirlScript Summer of Code 2026 Contributor.
-- 🏅 Postman API Fundamentals Student Expert.
-- ☁️ AWS Cloud Workshop.
-- 🤖 Salesforce Developer with Agentblazer Champion.
-- 🔐 Cisco Cybersecurity Certification.
-- 🧠 Microsoft Fundamental AI Concepts.
-- 📊 Deloitte Australia Technology Job Simulation.
-- 🚀 Tata GenAI Job Simulation.
-- 💻 Infosys Java and DSA Certifications.
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Manasa-Gangothri&show_icons=true&hide_border=true&bg_color=0D1117&title_color=BB86FC&
